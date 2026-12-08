@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 256">
+  <g>
+  <!-- Body and tail -->
+  <path d="M116 64 C150 60 170 86 166 118 C162 158 128 188 84 194 L34 222 L52 186 C40 168 40 140 54 116 C68 90 88 68 116 64 Z" fill="#46A97C"/>
+  <!-- Breast -->
+  <path d="M164 112 C162 150 132 180 92 188 C120 170 140 146 148 114 Z" fill="#F2A541"/>
+  <!-- Wing -->
+  <path d="M70 128 C92 112 122 116 132 132 C116 156 90 170 62 172 C58 156 60 140 70 128 Z" fill="#2A7556"/>
+  <!-- Beak -->
+  <path d="M162 84 L190 92 L164 102 Z" fill="#F2A541"/>
+  <!-- Eye -->
+  <circle cx="140" cy="88" r="8" fill="#FFFFFF"/>
+  <circle cx="142" cy="88" r="4.5" fill="#0B1218"/>
+  <!-- Song -->
+  <g fill="none" stroke="#6CC4EE" stroke-width="10" stroke-linecap="round">
+    <path d="M204 78 C212 86 212 100 204 108"/>
+    <path d="M222 62 C238 78 238 108 222 124"/>
+  </g>
+  </g>
+  <text x="268" y="166" font-family="DejaVu Sans" font-weight="bold" font-size="104" fill="#E8EEF2">Haikubox</text>
+</svg>

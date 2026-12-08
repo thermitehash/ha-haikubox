@@ -1,0 +1,35 @@
+{
+  "entity": {
+    "event": {
+      "bird": {
+        "default": "mdi:bird",
+        "state": {
+          "new_species": "mdi:star-circle"
+        }
+      }
+    },
+    "sensor": {
+      "last_bird": {
+        "default": "mdi:bird"
+      },
+      "last_heard": {
+        "default": "mdi:clock-outline"
+      },
+      "species_today": {
+        "default": "mdi:format-list-bulleted"
+      },
+      "detections_today": {
+        "default": "mdi:waveform"
+      },
+      "top_bird_today": {
+        "default": "mdi:trophy-outline"
+      },
+      "species_this_year": {
+        "default": "mdi:calendar-star"
+      },
+      "top_bird_this_year": {
+        "default": "mdi:trophy"
+      }
+    }
+  }
+}

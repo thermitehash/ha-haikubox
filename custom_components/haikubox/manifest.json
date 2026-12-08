@@ -1,0 +1,15 @@
+{
+  "domain": "haikubox",
+  "name": "Haikubox",
+  "codeowners": [
+    "@thermitehash"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/thermitehash/ha-haikubox",
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/thermitehash/ha-haikubox/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
