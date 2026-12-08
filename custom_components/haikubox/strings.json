@@ -1,0 +1,79 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a Haikubox",
+        "description": "Enter your Haikubox's serial code, or paste its share link (it looks like https://birds.haikubox.com/listen/…). Find it in the Haikubox app or on listen.haikubox.com under your box's settings.",
+        "data": {
+          "serial": "Serial code or share link"
+        },
+        "data_description": {
+          "serial": "Detections are read from Haikubox's public cloud API. The box has no local connection."
+        }
+      }
+    },
+    "error": {
+      "invalid_serial": "That doesn't look like a Haikubox serial code or share link.",
+      "not_found": "Haikubox has no box with that serial code.",
+      "cannot_connect": "Couldn't reach Haikubox. Try again in a minute."
+    },
+    "abort": {
+      "already_configured": "This Haikubox is already added."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Haikubox options",
+        "data": {
+          "scan_interval": "Check for new birds every"
+        },
+        "data_description": {
+          "scan_interval": "Minutes between checks. Haikubox may rate-limit very frequent requests."
+        }
+      }
+    }
+  },
+  "entity": {
+    "event": {
+      "bird": {
+        "name": "Bird heard",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "detected": "Detected",
+              "first_today": "First of the day",
+              "new_species": "New species"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "last_bird": {
+        "name": "Last bird"
+      },
+      "last_heard": {
+        "name": "Last heard"
+      },
+      "species_today": {
+        "name": "Species today",
+        "unit_of_measurement": "species"
+      },
+      "detections_today": {
+        "name": "Detections today",
+        "unit_of_measurement": "detections"
+      },
+      "top_bird_today": {
+        "name": "Top bird today"
+      },
+      "species_this_year": {
+        "name": "Species this year",
+        "unit_of_measurement": "species"
+      },
+      "top_bird_this_year": {
+        "name": "Top bird this year"
+      }
+    }
+  }
+}
