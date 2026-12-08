@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Add a Haikubox",
-        "description": "Enter your Haikubox's serial code, or paste its share link (it looks like https://birds.haikubox.com/listen/…). Find it in the Haikubox app or on listen.haikubox.com under your box's settings.",
+        "description": "Enter your Haikubox's serial code, or paste its share link (it looks like {link_example}). Both are in the Haikubox app under your box's settings or Share.",
         "data": {
           "serial": "Serial code or share link"
         },

@@ -63,6 +63,9 @@ class HaikuboxConfigFlow(ConfigFlow, domain=DOMAIN):
             step_id="user",
             data_schema=vol.Schema({vol.Required(CONF_SERIAL): TextSelector()}),
             errors=errors,
+            description_placeholders={
+                "link_example": "https://birds.haikubox.com/listen/<serial>"
+            },
         )
 
     @staticmethod
